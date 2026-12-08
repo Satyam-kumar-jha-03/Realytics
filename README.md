@@ -1,7 +1,7 @@
 <div align="center">
   <img src="../main/frontend/logo.png" alt="REALYTICS Logo" width="160" />
   <h1>REALYTICS</h1>
-  <p><strong>Enterprise AI-Powered Content Authentication & Deepfake Detection Platform</strong></p>
+  <p><strong>Enterprise AI-Powered Content Detection Platform</strong></p>
 
   <p>
     <img src="https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
