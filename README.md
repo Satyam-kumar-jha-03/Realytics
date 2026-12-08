@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="../frontend/logo.png" alt="REALYTICS Logo" width="160" />
+  <img src="../main/frontend/logo.png" alt="REALYTICS Logo" width="160" />
   <h1>REALYTICS</h1>
   <p><strong>Enterprise AI-Powered Content Authentication & Deepfake Detection Platform</strong></p>
 
